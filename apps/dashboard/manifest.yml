@@ -1,5 +1,0 @@
----
-name: Open OnDemand Dashboard
-description: |
-  The Open OnDemand Dashboard is the main component of Open OnDemand.
-  See [DEVELOPMENT.md](https://github.com/OSC/ondemand/blob/master/DEVELOPMENT.md) for instructions on developing this component.
