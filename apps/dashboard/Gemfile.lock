@@ -116,7 +116,7 @@ GEM
       railties (>= 6.0.0)
     dalli (5.0.2)
       logger
-    date (3.6.0)
+    date (3.7.0)
     domain_name (0.6.20240107)
     dotenv (2.8.1)
     dotenv-rails (2.8.1)
@@ -219,7 +219,7 @@ GEM
     mustermann (3.1.1)
     net-http (0.9.1)
       uri (>= 0.11.1)
-    net-imap (0.4.24)
+    net-imap (0.4.25)
       date
       net-protocol
     net-pop (0.1.2)
